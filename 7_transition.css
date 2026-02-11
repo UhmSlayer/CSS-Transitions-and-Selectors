@@ -1,0 +1,160 @@
+#menuItems {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 15%;
+    height: 100vh;
+    background-color: #faf315;
+    padding-top: 20px;
+    box-sizing: border-box;
+}
+
+.dropdownWrapper {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+#jumpMenu {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.dropdownWrapper:hover #jumpMenu {
+    max-height: 500px;
+}
+
+#jumpMenu a {
+    display: block;
+    padding: 8px 10px;
+    background-color: blue;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+#jumpMenu a:hover {
+    background-color: rgb(218, 165, 32);
+    color: black;
+}
+
+#menuItems button {
+    display: block;
+    width: 90%;
+    margin: 10px auto;
+    padding: 10px;
+    cursor: pointer;
+    background-color: blue;
+    color: white;
+    border: none;
+    text-align: center;
+    font-size: 15px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+#menuItems button:hover {
+    background-color: rgb(218, 165, 32);
+    color: black;
+}
+
+main {
+    margin-left: 15%;
+    padding-top: 90px;
+    padding-left: 20px;
+    box-sizing: border-box;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 15%;
+    width: 85%;
+    height: 70px;
+    background-color: #ea1010;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgb(0, 0, 0);
+    font-size: 1.5em;
+    z-index: 10;
+}
+
+main > h1 {
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+#container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+#container article {
+    width: 300px;
+    padding: 15px;
+    background-color: #bcbbbb;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    box-sizing: border-box;
+    color: #666;
+    transition: color 2s ease, transform 2s ease;
+}
+
+#container article:hover {
+    color: #222;
+    transform: scale(1.05);
+}
+
+#container article h2 {
+    margin-top: 0;
+}
+
+#container article p {
+    line-height: 1.6;
+}
+
+#container article > p:first-of-type::first-letter {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 36px;
+}
+
+#container article a {
+    color: #003366;
+    text-decoration: none;
+}
+
+#container article a:hover {
+    text-decoration: underline;
+}
+
+#thanks {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: rgb(173, 201, 230);
+    border: 2px solid rgb(4, 4, 80);
+    padding: 12px 16px;
+}
+
+footer {
+    margin-top: 40px;
+    padding: 20px;
+}
+
+a[href*="google.com"]::after {
+    content: "";
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    margin-left: 6px;
+    background-image: url("arrow.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    vertical-align: middle;
+}
